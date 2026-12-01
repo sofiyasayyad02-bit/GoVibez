@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp Form - GoVibez</title>
+    <meta name="description" content="GoVibez helps you explore incredible destinations across India with handpicked packages, easy booking and 24/7 travel support.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <!-- ============ Header ============ -->
+    <header class="gv-header">
+        <nav class="navbar gv-navbar" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand gv-brand" href="index.html">
+                    <span class="gv-brand-icon"><i class="bi bi-airplane-fill"></i></span>
+                    Go<em>Vibez</em>
+                </a>
+                <div class="gv-desktop-nav">
+                    <ul class="gv-desktop-links navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    </ul>
+                    <div class="gv-desktop-actions">
+                        <a class="gv-btn sm gv-contact-btn" href="contact.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> Contact Us</a>
+                        <a class="gv-btn sm gv-login-btn" href="signin.html"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i> Log In</a>
+                        <a class="gv-btn sm" href="booking.html">Book Your Trip</a>
+                    </div>
+                </div>
+                <button class="gv-toggler navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#gvNavDrawer" aria-controls="gvNavDrawer" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <dialog class="drawer drawer-end gv-drawer" id="gvNavDrawer" aria-labelledby="gvNavDrawerLabel">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="gvNavDrawerLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body mb-2 md:mb-0">
+                        <ul class="nav navbar-nav me-auto">
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                            <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="gv-drawer-actions">
+                            <a class="gv-btn sm gv-login-btn" href="signin.html"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i> Log In</a>
+                            <a class="btn-solid theme-primary" href="booking.html">Book Your Trip</a>
+                            <a class="gv-btn sm gv-contact-btn" href="contact.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> Contact Us</a>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============ Sign Up Form ============ -->
+    <main>
+        <section class="gv-section gv-auth-section">
+            <div class="container">
+                <div class="gv-auth-card">
+                    <div class="text-center mb-4">
+                        <span class="gv-feature-icon mx-auto"><i class="bi bi-person-plus"></i></span>
+                        <h1 class="gv-display gv-auth-title">Create your account</h1>
+                        <p class="gv-lead mb-0">Sign up to start planning your next adventure.</p>
+                    </div>
+                    <form id="signupForm" method="post">
+                        <div class="form-field">
+                            <label for="signupName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="signupName" name="fullName"
+                                placeholder="Enter your full name" autocomplete="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="signupEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="signupEmail" name="email"
+                                placeholder="name@example.com" autocomplete="email" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="signupPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="signupPassword" name="password"
+                                placeholder="Create a password" autocomplete="new-password" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="confirmPassword" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="confirmPassword" name="confirmPassword"
+                                placeholder="Re-enter your password" autocomplete="new-password" required>
+                        </div>
+                        <button type="submit" class="gv-btn gv-btn-block">Create Account</button>
+                    </form>
+                    <p class="gv-auth-switch mb-0">Already have an account? <a href="signin.html">Sign in</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ Footer ============ -->
+    <footer class="gv-footer">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-12 md:col-4">
+                    <div class="gv-footer-brand">
+                        <span class="gv-brand-icon"><i class="bi bi-airplane-fill"></i></span>
+                        Go<em style="color: var(--gv-teal-400); font-style: normal;">Vibez</em>
+                    </div>
+                    <p>Your trusted travel companion for exploring incredible destinations across India — easy booking,
+                        great stays and 24/7 support.</p>
+                    <div class="gv-social">
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 md:col-2">
+                    <h5>Explore</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 md:col-2">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="booking.html">Book a Trip</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html">FAQs</a></li>
+                        <li><a href="contact.html">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 md:col-4">
+                    <h5>Get in Touch</h5>
+                    <ul>
+                        <li><i class="bi bi-geo-alt me-2"></i> 24 Travel Street, Bangalore, India</li>
+                        <li><i class="bi bi-telephone me-2"></i> +91 98765 43210</li>
+                        <li><i class="bi bi-envelope me-2"></i> hello@govibez.travel</li>
+                        <li><i class="bi bi-clock me-2"></i> Mon - Sun · 24/7 Support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="gv-footer-bottom">
+                <span>&copy; <span data-gv-year>2026</span> GoVibez Travel. All rights reserved.</span>
+                <span>Crafted with care · Bootstrap 6</span>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script src="./JS/script.js"></script>
+
+</body>
+
+</html>

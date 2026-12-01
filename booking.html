@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip - GoVibez</title>
+    <meta name="description" content="Book your GoVibez trip — tell us your destination, dates and travellers, and our team will confirm your itinerary.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- ============ Header ============ -->
+    <header class="gv-header">
+        <nav class="navbar gv-navbar" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand gv-brand" href="index.html">
+                    <span class="gv-brand-icon"><i class="bi bi-airplane-fill"></i></span>
+                    Go<em>Vibez</em>
+                </a>
+                <div class="gv-desktop-nav">
+                    <ul class="gv-desktop-links navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    </ul>
+                    <div class="gv-desktop-actions">
+                        <a class="gv-btn sm gv-contact-btn" href="contact.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> Contact Us</a>
+                        <a class="gv-btn sm gv-login-btn" href="signin.html"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i> Log In</a>
+                        <a class="gv-btn sm" href="booking.html">Book Your Trip</a>
+                    </div>
+                </div>
+                <button class="gv-toggler navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#gvNavDrawer" aria-controls="gvNavDrawer" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <dialog class="drawer drawer-end gv-drawer" id="gvNavDrawer" aria-labelledby="gvNavDrawerLabel">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="gvNavDrawerLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body mb-2 md:mb-0">
+                        <ul class="nav navbar-nav me-auto">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                            <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="booking.html">Booking</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="gv-drawer-actions">
+                            <a class="gv-btn sm gv-login-btn" href="signin.html"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i> Log In</a>
+                            <a class="btn-solid theme-primary" href="booking.html">Book Your Trip</a>
+                            <a class="gv-btn sm gv-contact-btn" href="contact.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> Contact Us</a>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============ Page Hero ============ -->
+    <section class="gv-page-hero">
+        <div class="container">
+            <nav class="gv-crumbs" aria-label="Breadcrumb">
+                <a href="index.html">Home</a><i class="bi bi-chevron-right" style="font-size:.7rem;"></i><span>Booking</span>
+            </nav>
+            <h1>Book Your Trip</h1>
+            <p>Tell us where you want to go — our travel experts will craft and confirm your itinerary within 24 hours.</p>
+        </div>
+    </section>
+
+    <!-- ============ Booking Form ============ -->
+    <section class="gv-section">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-12 lg:col-7">
+                    <div class="gv-feature h-100" style="padding: clamp(1.5rem, 4vw, 2.5rem);">
+                        <h2 class="gv-display" style="font-size: 1.6rem; margin-bottom: .4rem;">Trip Details</h2>
+                        <p class="gv-lead mb-4">Fill in your information — no payment required now.</p>
+
+                        <form id="bookingForm" novalidate>
+                            <div class="row gy-3">
+                                <div class="col-12 md:col-6">
+                                    <div class="form-field">
+                                        <label for="bkName" class="form-label">Full Name</label>
+                                        <input type="text" class="form-control" id="bkName" placeholder="Enter your full name" required>
+                                    </div>
+                                </div>
+                                <div class="col-12 md:col-6">
+                                    <div class="form-field">
+                                        <label for="bkEmail" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="bkEmail" placeholder="name@example.com" required>
+                                    </div>
+                                </div>
+                                <div class="col-12 md:col-6">
+                                    <div class="form-field">
+                                        <label for="bkPhone" class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control" id="bkPhone" placeholder="+91 98765 43210">
+                                    </div>
+                                </div>
+                                <div class="col-12 md:col-6">
+                                    <div class="form-field">
+                                        <label for="bkDestination" class="form-label">Destination</label>
+                                        <select class="form-control" id="bkDestination" required>
+                                            <option value="" selected disabled>Choose destination…</option>
+                                            <option value="agra">Agra</option>
+                                            <option value="goa">Goa</option>
+                                            <option value="jaipur">Jaipur</option>
+                                            <option value="manali">Manali</option>
+                                            <option value="kerala">Kerala</option>
+                                            <option value="kashmir">Kashmir</option>
+                                            <option value="ladakh">Ladakh</option>
+                                            <option value="andaman">Andaman &amp; Nicobar</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-12 md:col-6">
+                                    <div class="form-field">
+                                        <label for="bkGuests" class="form-label">Travellers</label>
+                                        <select class="form-control" id="bkGuests">
+                                            <option>1 Adult</option>
+                                            <option selected>2 Adults</option>
+                                            <option>2 Adults + 1 Child</option>
+                                            <option>2 Adults + 2 Children</option>
+                                            <option>4+ Adults</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-12 md:col-6">
+                                    <div class="form-field">
+                                        <label class="form-label" id="bkDateLabel">Preferred Travel Dates</label>
+                                        <button type="button" class="gv-date-btn" id="bkDate"
+                                            aria-labelledby="bkDateLabel bkDateValue" data-bs-locale="en-US"
+                                            data-bs-date-format='{"month":"2-digit","day":"2-digit","year":"numeric"}'
+                                            data-bs-selection-mode="multiple" data-bs-toggle="datepicker">
+                                            <i class="bi bi-calendar3"></i>
+                                            <span id="bkDateValue" data-bs-datepicker-display>Choose dates</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-field mt-2">
+                                <label for="bkNotes" class="form-label">Special Requests <small class="text-muted fw-normal">(optional)</small></label>
+                                <textarea class="form-control" id="bkNotes" rows="3" placeholder="Dietary needs, accessibility, honeymoon setup, etc."></textarea>
+                            </div>
+                            <button type="submit" class="btn-solid theme-primary w-100 mt-3" style="min-height: 3.2rem; font-weight: 700; font-size: 1.05rem;">Submit Booking Request</button>
+                            <p class="form-text text-center mt-2 mb-0"><i class="bi bi-shield-check me-1"></i> Free cancellation up to 7 days before travel.</p>
+                        </form>
+
+                        <div id="bookingSuccess" class="d-none text-center py-5">
+                            <div class="gv-feature-icon mx-auto mb-3" style="width: 4.5rem; height: 4.5rem; font-size: 2rem;"><i class="bi bi-check-lg"></i></div>
+                            <h3 class="gv-display" style="font-size: 1.7rem;">Booking request received!</h3>
+                            <p class="gv-lead mt-2 mb-1">Reference: <strong id="bkRef" class="gv-text-teal"></strong></p>
+                            <p class="form-text mb-4">Our travel experts will contact you within 24 hours to confirm your trip and share a detailed itinerary.</p>
+                            <button type="button" class="btn-solid theme-primary" data-gv-reset-booking>Book Another Trip</button>
+                            <a href="packages.html" class="btn-outline theme-secondary ms-2">Browse Packages</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 lg:col-5">
+                    <div class="gv-feature h-100 mb-4">
+                        <h3 class="gv-display" style="font-size: 1.3rem;">Your Booking</h3>
+                        <div class="gv-booking-summary mt-3">
+                            <div>
+                                <div class="pkg-name">Custom Trip</div>
+                                <div class="pkg-meta">Tailored to your destination &amp; dates</div>
+                            </div>
+                            <div class="pkg-price">Custom quote</div>
+                        </div>
+                        <ul class="gv-includes mt-3">
+                            <li><i class="bi bi-check-circle-fill"></i> Personalised itinerary</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Verified hotels &amp; transport</li>
+                            <li><i class="bi bi-check-circle-fill"></i> 24/7 on-trip support</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Flexible cancellation</li>
+                        </ul>
+                    </div>
+                    <div class="gv-feature">
+                        <h3 class="gv-display" style="font-size: 1.15rem;"><i class="bi bi-headset gv-text-teal me-2"></i>Need help deciding?</h3>
+                        <p>Talk to a travel expert before booking — free consultation, no obligation.</p>
+                        <a href="tel:+919876543210" class="gv-btn warm sm mt-2"><i class="bi bi-telephone"></i> +91 98765 43210</a>
+                        <a href="contact.html" class="gv-btn ghost sm mt-2" style="color: var(--gv-teal-700); border-color: var(--gv-line); background:#fff;">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Footer ============ -->
+    <footer class="gv-footer">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-12 md:col-4">
+                    <div class="gv-footer-brand">
+                        <span class="gv-brand-icon"><i class="bi bi-airplane-fill"></i></span>
+                        Go<em style="color: var(--gv-teal-400); font-style: normal;">Vibez</em>
+                    </div>
+                    <p>Your trusted travel companion for exploring incredible destinations across India — easy booking, great stays and 24/7 support.</p>
+                    <div class="gv-social">
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 md:col-2">
+                    <h5>Explore</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 md:col-2">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="booking.html">Book a Trip</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html">FAQs</a></li>
+                        <li><a href="contact.html">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 md:col-4">
+                    <h5>Get in Touch</h5>
+                    <ul>
+                        <li><i class="bi bi-geo-alt me-2"></i> 24 Travel Street, Bangalore, India</li>
+                        <li><i class="bi bi-telephone me-2"></i> +91 98765 43210</li>
+                        <li><i class="bi bi-envelope me-2"></i> hello@govibez.travel</li>
+                        <li><i class="bi bi-clock me-2"></i> Mon - Sun · 24/7 Support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="gv-footer-bottom">
+                <span>&copy; <span data-gv-year>2026</span> GoVibez Travel. All rights reserved.</span>
+                <span>Crafted with care · Bootstrap 6</span>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script src="./JS/script.js"></script>
+</body>
+
+</html>

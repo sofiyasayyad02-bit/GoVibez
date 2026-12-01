@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoVibez — Travel Beyond Limits</title>
+    <meta name="description" content="GoVibez helps you explore incredible destinations across India with handpicked packages, easy booking and 24/7 travel support.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- ============ Header ============ -->
+    <header class="gv-header">
+        <nav class="navbar gv-navbar" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand gv-brand" href="index.html">
+                    <span class="gv-brand-icon"><i class="bi bi-airplane-fill"></i></span>
+                    Go<em>Vibez</em>
+                </a>
+                <div class="gv-desktop-nav">
+                    <ul class="gv-desktop-links navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                    </ul>
+                    <div class="gv-desktop-actions">
+                        <a class="gv-btn sm gv-contact-btn" href="contact.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> Contact Us</a>
+                        <a class="gv-btn sm gv-login-btn" href="signin.html"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i> Log In</a>
+                        <a class="gv-btn sm" href="booking.html">Book Your Trip</a>
+                    </div>
+                </div>
+                <button class="gv-toggler navbar-toggler" type="button" data-bs-toggle="drawer"
+                    data-bs-target="#gvNavDrawer" aria-controls="gvNavDrawer" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <dialog class="drawer drawer-end gv-drawer" id="gvNavDrawer" aria-labelledby="gvNavDrawerLabel">
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="gvNavDrawerLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body mb-2 md:mb-0">
+                        <ul class="nav navbar-nav me-auto">
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                            <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="gv-drawer-actions">
+                            <a class="gv-btn sm gv-login-btn" href="signin.html"><i class="bi bi-box-arrow-in-right" aria-hidden="true"></i> Log In</a>
+                            <a class="btn-solid theme-primary" href="booking.html">Book Your Trip</a>
+                            <a class="gv-btn sm gv-contact-btn" href="contact.html"><i class="bi bi-chat-dots" aria-hidden="true"></i> Contact Us</a>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============ Hero Carousel ============ -->
+    <section class="gv-hero" aria-label="Featured destinations">
+        <div class="carousel slide carousel-fade gv-hero-carousel" id="gvHero" data-bs-autoplay="true"
+            data-bs-interval="6000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="gv-slide">
+                        <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=1920&q=80"
+                            alt="Traveler standing on a mountain summit at sunrise">
+                        <div class="gv-slide-shade"></div>
+                        <div class="gv-slide-content container">
+                            <span class="gv-eyebrow gv-eyebrow-light">Wanderlust Awaits</span>
+                            <h1>Find your next adventure</h1>
+                            <p>From Himalayan peaks to tropical backwaters — discover handpicked trips crafted for every kind of traveller.</p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="destinations.html" class="gv-btn lg">Explore Destinations <i class="bi bi-arrow-right"></i></a>
+                                <a href="packages.html" class="gv-btn ghost lg">View Packages</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="gv-slide">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80"
+                            alt="Turquoise beach with palm trees">
+                        <div class="gv-slide-shade"></div>
+                        <div class="gv-slide-content container">
+                            <span class="gv-eyebrow gv-eyebrow-light">Beach Escapes</span>
+                            <h1>Sun, sand &amp; serenity</h1>
+                            <p>Unwind on pristine coastlines with our curated beach packages — Goa, Andaman and beyond.</p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="packages.html" class="gv-btn lg">Beach Packages <i class="bi bi-arrow-right"></i></a>
+                                <a href="destinations.html" class="gv-btn ghost lg">All Destinations</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="gv-slide">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80"
+                            alt="Snow covered mountain range">
+                        <div class="gv-slide-shade"></div>
+                        <div class="gv-slide-content container">
+                            <span class="gv-eyebrow gv-eyebrow-light">Himalayan Trails</span>
+                            <h1>Where mountains call</h1>
+                            <p>Trek through Manali, Leh-Ladakh and Kashmir with expert guides and comfortable stays.</p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="packages.html" class="gv-btn lg">Adventure Trips <i class="bi bi-arrow-right"></i></a>
+                                <a href="destinations.html" class="gv-btn ghost lg">Explore Maps</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="gv-slide">
+                        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1920&q=80"
+                            alt="Taj Mahal at sunrise">
+                        <div class="gv-slide-shade"></div>
+                        <div class="gv-slide-content container">
+                            <span class="gv-eyebrow gv-eyebrow-light">Heritage &amp; Culture</span>
+                            <h1>Walk through living history</h1>
+                            <p>Experience royal Rajasthan, the Taj Mahal and Kerala's backwaters with local experts.</p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="packages.html" class="gv-btn lg">Cultural Tours <i class="bi bi-arrow-right"></i></a>
+                                <a href="about.html" class="gv-btn ghost lg">Our Story</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" class="gv-hero-control prev" data-bs-target="#gvHero" data-bs-slide="prev"
+                aria-label="Previous slide"><i class="bi bi-chevron-left"></i></button>
+            <button type="button" class="gv-hero-control next" data-bs-target="#gvHero" data-bs-slide="next"
+                aria-label="Next slide"><i class="bi bi-chevron-right"></i></button>
+
+            <div class="gv-hero-indicators carousel-indicators">
+                <button type="button" data-bs-target="#gvHero" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#gvHero" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#gvHero" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#gvHero" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Stats ============ -->
+    <section class="gv-section-dark" aria-label="GoVibez in numbers">
+        <div class="container">
+            <div class="gv-stats rounded-4 overflow-hidden">
+                <div class="gv-stat gv-reveal">
+                    <div class="gv-stat-num"><span data-count="50" data-count-suffix="+">0</span></div>
+                    <div class="gv-stat-label">Destinations</div>
+                </div>
+                <div class="gv-stat gv-reveal gv-reveal-d1">
+                    <div class="gv-stat-num"><span data-count="25" data-count-suffix="K+">0</span></div>
+                    <div class="gv-stat-label">Happy Travellers</div>
+                </div>
+                <div class="gv-stat gv-reveal gv-reveal-d2">
+                    <div class="gv-stat-num"><span data-count="4.9" data-count-decimals="1" data-count-suffix="/5">0</span></div>
+                    <div class="gv-stat-label">Average Rating</div>
+                </div>
+                <div class="gv-stat gv-reveal gv-reveal-d3">
+                    <div class="gv-stat-num"><span data-count="24" data-count-suffix="/7">0</span></div>
+                    <div class="gv-stat-label">Travel Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Why Choose GoVibez ============ -->
+    <section class="gv-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="gv-eyebrow gv-reveal">Why GoVibez</span>
+                <h2 class="gv-display gv-reveal gv-reveal-d1 mt-2" style="font-size: clamp(1.8rem, 4vw, 2.6rem);">Travel made simple &amp; memorable</h2>
+                <p class="gv-lead mx-auto gv-reveal gv-reveal-d2" style="max-width: 56ch;">We take care of the details so you can focus on the experience.</p>
+            </div>
+            <div class="row gy-4">
+                <div class="col-12 sm:col-6 md:col-3 gv-reveal">
+                    <div class="gv-feature h-100">
+                        <div class="gv-feature-icon"><i class="bi bi-calendar2-check"></i></div>
+                        <h3>Easy Booking</h3>
+                        <p>Book travel packages in minutes with our simple, transparent booking system.</p>
+                    </div>
+                </div>
+                <div class="col-12 sm:col-6 md:col-3 gv-reveal gv-reveal-d1">
+                    <div class="gv-feature h-100">
+                        <div class="gv-feature-icon warm"><i class="bi bi-building"></i></div>
+                        <h3>Best Stays</h3>
+                        <p>Handpicked hotels, resorts and houseboats at prices that won't break the bank.</p>
+                    </div>
+                </div>
+                <div class="col-12 sm:col-6 md:col-3 gv-reveal gv-reveal-d2">
+                    <div class="gv-feature h-100">
+                        <div class="gv-feature-icon"><i class="bi bi-shield-check"></i></div>
+                        <h3>Secure Trips</h3>
+                        <p>Verified partners, flexible cancellations and complete trip protection.</p>
+                    </div>
+                </div>
+                <div class="col-12 sm:col-6 md:col-3 gv-reveal gv-reveal-d3">
+                    <div class="gv-feature h-100">
+                        <div class="gv-feature-icon warm"><i class="bi bi-headset"></i></div>
+                        <h3>24/7 Support</h3>
+                        <p>Real humans on call around the clock — before, during and after your trip.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Popular Destinations ============ -->
+    <section class="gv-section gv-bg-soft">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-4">
+                <div>
+                    <span class="gv-eyebrow gv-reveal">Trending Now</span>
+                    <h2 class="gv-display gv-reveal gv-reveal-d1 mt-2" style="font-size: clamp(1.8rem, 4vw, 2.6rem);">Popular destinations</h2>
+                </div>
+                <a href="destinations.html" class="gv-btn ghost gv-reveal gv-reveal-d2" style="color: var(--gv-teal-700); border-color: var(--gv-line); background:#fff;">View all <i class="bi bi-arrow-right"></i></a>
+            </div>
+
+            <div class="row gy-4">
+                <!-- Agra -->
+                <div class="col-12 sm:col-6 lg:col-3 gv-reveal">
+                    <article class="gv-card">
+                        <div class="gv-card-media">
+                            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=75" alt="Taj Mahal in Agra" loading="lazy">
+                            <span class="gv-card-cat">Heritage</span>
+                            <span class="gv-card-rating"><i class="bi bi-star-fill"></i> 4.8</span>
+                        </div>
+                        <div class="gv-card-body">
+                            <h3 class="gv-card-title"><a href="destinations.html" class="stretched-link">Agra</a></h3>
+                            <span class="gv-card-loc"><i class="bi bi-geo-alt-fill"></i> Uttar Pradesh</span>
+                            <p class="gv-card-text">Witness the Taj Mahal at sunrise and explore Mughal-era forts and gardens.</p>
+                            <div class="gv-card-meta">
+                                <span><i class="bi bi-clock"></i> 2-3 days</span>
+                                <span><i class="bi bi-people"></i> Families</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <!-- Goa -->
+                <div class="col-12 sm:col-6 lg:col-3 gv-reveal gv-reveal-d1">
+                    <article class="gv-card">
+                        <div class="gv-card-media">
+                            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=75" alt="Goa beach" loading="lazy">
+                            <span class="gv-card-cat">Beach</span>
+                            <span class="gv-card-rating"><i class="bi bi-star-fill"></i> 4.7</span>
+                        </div>
+                        <div class="gv-card-body">
+                            <h3 class="gv-card-title"><a href="destinations.html" class="stretched-link">Goa</a></h3>
+                            <span class="gv-card-loc"><i class="bi bi-geo-alt-fill"></i> Coastal India</span>
+                            <p class="gv-card-text">Sun-kissed beaches, Portuguese charm, nightlife and world-class seafood.</p>
+                            <div class="gv-card-meta">
+                                <span><i class="bi bi-clock"></i> 4-5 days</span>
+                                <span><i class="bi bi-people"></i> Couples</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <!-- Jaipur -->
+                <div class="col-12 sm:col-6 lg:col-3 gv-reveal gv-reveal-d2">
+                    <article class="gv-card">
+                        <div class="gv-card-media">
+                            <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=75" alt="Hawa Mahal Jaipur" loading="lazy">
+                            <span class="gv-card-cat">Royal</span>
+                            <span class="gv-card-rating"><i class="bi bi-star-fill"></i> 4.6</span>
+                        </div>
+                        <div class="gv-card-body">
+                            <h3 class="gv-card-title"><a href="destinations.html" class="stretched-link">Jaipur</a></h3>
+                            <span class="gv-card-loc"><i class="bi bi-geo-alt-fill"></i> Rajasthan</span>
+                            <p class="gv-card-text">The Pink City — palaces, forts, bazaars and royal cuisine await.</p>
+                            <div class="gv-card-meta">
+                                <span><i class="bi bi-clock"></i> 3-4 days</span>
+                                <span><i class="bi bi-people"></i> Families</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <!-- Kerala -->
+                <div class="col-12 sm:col-6 lg:col-3 gv-reveal gv-reveal-d3">
+                    <article class="gv-card">
+                        <div class="gv-card-media">
+                            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=75" alt="Kerala backwaters houseboat" loading="lazy">
+                            <span class="gv-card-cat">Backwaters</span>
+                            <span class="gv-card-rating"><i class="bi bi-star-fill"></i> 4.8</span>
+                        </div>
+                        <div class="gv-card-body">
+                            <h3 class="gv-card-title"><a href="destinations.html" class="stretched-link">Kerala</a></h3>
+                            <span class="gv-card-loc"><i class="bi bi-geo-alt-fill"></i> God's Own Country</span>
+                            <p class="gv-card-text">Cruise palm-lined backwaters, tea gardens and ayurvedic bliss.</p>
+                            <div class="gv-card-meta">
+                                <span><i class="bi bi-clock"></i> 5-6 days</span>
+                                <span><i class="bi bi-people"></i> Honeymoon</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Featured Packages ============ -->
+    <section class="gv-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="gv-eyebrow gv-reveal">Handpicked For You</span>
+                <h2 class="gv-display gv-reveal gv-reveal-d1 mt-2" style="font-size: clamp(1.8rem, 4vw, 2.6rem);">Featured packages</h2>
+                <p class="gv-lead mx-auto gv-reveal gv-reveal-d2" style="max-width: 52ch;">Ready-made itineraries with stays, transfers and experiences included.</p>
+            </div>
+
+            <div class="row gy-4">
+                <!-- Goa Beach Escape -->
+                <div class="col-12 md:col-4 gv-item" data-cat="beach" data-name="goa beach escape package">
+                    <article class="gv-card gv-reveal">
+                        <div class="gv-card-media">
+                            <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=75" alt="Goa beach aerial view" loading="lazy">
+                            <span class="gv-card-cat">Beach</span>
+                            <span class="gv-card-rating"><i class="bi bi-star-fill"></i> 4.7</span>
+                        </div>
+                        <div class="gv-card-body">
+                            <h3 class="gv-card-title">Goa Beach Escape</h3>
+                            <span class="gv-card-loc"><i class="bi bi-geo-alt-fill"></i> North &amp; South Goa</span>
+                            <ul class="gv-includes">
+                                <li><i class="bi bi-check-circle-fill"></i> 4 nights beach resort stay</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Airport transfers &amp; cab</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Water sports &amp; island trip</li>
+                                <li class="muted"><i class="bi bi-dash-circle"></i> Flights not included</li>
+                            </ul>
+                            <div class="gv-card-meta">
+                                <span><i class="bi bi-clock"></i> 5 Days / 4 Nights</span>
+                                <span><i class="bi bi-people"></i> 2-4 guests</span>
+                            </div>
+                        </div>
+                        <div class="gv-card-foot">
+                            <div>
+                                <span class="gv-price">₹15,999</span> <span class="gv-price-old">₹19,999</span>
+                                <span class="gv-price-save d-block mt-1">20% off</span>
+                            </div>
+                            <button type="button" class="gv-btn sm gv-book-btn"
+                                data-name="Goa Beach Escape" data-meta="5 Days / 4 Nights · North & South Goa"
+                                data-price="₹15,999" data-dest="goa"
+                                data-bs-toggle="dialog" data-bs-target="#bookingDialog">Book Now</button>
+                        </div>
+                    </article>
+                </div>
+                <!-- Manali Adventure -->
+                <div class="col-12 md:col-4 gv-item" data-cat="adventure mountains" data-name="manali adventure package himalaya">
+                    <article class="gv-card gv-reveal gv-reveal-d1">
+                        <div class="gv-card-media">
+                            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=75" alt="Snowy mountains of Manali" loading="lazy">
+                            <span class="gv-card-cat">Adventure</span>
+                            <span class="gv-card-rating"><i class="bi bi-star-fill"></i> 4.9</span>
+                        </div>
+                        <div class="gv-card-body">
+                            <h3 class="gv-card-title">Manali Adventure</h3>
+                            <span class="gv-card-loc"><i class="bi bi-geo-alt-fill"></i> Himachal Pradesh</span>
+                            <ul class="gv-includes">
+                                <li><i class="bi bi-check-circle-fill"></i> 5 nights mountain stay</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Rohtang &amp; Solang excursions</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Treks with certified guides</li>
+                                <li><i class="bi bi-check-circle-fill"></i> All transfers included</li>
+                            </ul>
+                            <div class="gv-card-meta">
+                                <span><i class="bi bi-clock"></i> 7 Days / 6 Nights</span>
+                                <span><i class="bi bi-people"></i> 2-6 guests</span>
+                            </div>
+                        </div>
+                        <div class="gv-card-foot">
+                            <div>
+                                <span class="gv-price">₹24,999</span> <span class="gv-price-old">₹29,999</span>
+                                <span class="gv-price-save d-block mt-1">17% off</span>
+                            </div>
+                            <button type="button" class="gv-btn sm gv-book-btn"
+                                data-name="Manali Adventure" data-meta="7 Days / 6 Nights · Himachal Pradesh"
+                                data-price="₹24,999" data-dest="manali"
+                                data-bs-toggle="dialog" data-bs-target="#bookingDialog">Book Now</button>
+                        </div>
+                    </article>
+                </div>
+                <!-- Kerala Backwaters -->
+                <div class="col-12 md:col-4 gv-item" data-cat="backwater heritage" data-name="kerala backwaters package houseboat">
+                    <article class="gv-card gv-reveal gv-reveal-d2">
+                        <div class="gv-card-media">
+                            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=75" alt="Houseboat on Kerala backwaters" loading="lazy">
+                            <span class="gv-card-cat">Backwaters</span>
+                            <span class="gv-card-rating"><i class="bi bi-star-fill"></i> 4.8</span>
+                        </div>
+                        <div class="gv-card-body">
+                            <h3 class="gv-card-title">Kerala Backwaters</h3>
+                            <span class="gv-card-loc"><i class="bi bi-geo-alt-fill"></i> Alleppey, Kerala</span>
+                            <ul class="gv-includes">
+                                <li><i class="bi bi-check-circle-fill"></i> Deluxe houseboat stay</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Meals with local cuisine</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Village &amp; temple visits</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Kayak &amp; fishing experiences</li>
+                            </ul>
+                            <div class="gv-card-meta">
+                                <span><i class="bi bi-clock"></i> 6 Days / 5 Nights</span>
+                                <span><i class="bi bi-people"></i> 2-2 guests</span>
+                            </div>
+                        </div>
+                        <div class="gv-card-foot">
+                            <div>
+                                <span class="gv-price">₹27,499</span> <span class="gv-price-old">₹32,000</span>
+                                <span class="gv-price-save d-block mt-1">14% off</span>
+                            </div>
+                            <button type="button" class="gv-btn sm gv-book-btn"
+                                data-name="Kerala Backwaters" data-meta="6 Days / 5 Nights · Alleppey, Kerala"
+                                data-price="₹27,499" data-dest="kerala"
+                                data-bs-toggle="dialog" data-bs-target="#bookingDialog">Book Now</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="text-center mt-5 gv-reveal">
+                <a href="packages.html" class="gv-btn lg">See all packages <i class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Testimonials ============ -->
+    <section class="gv-section gv-section-dark">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="gv-eyebrow gv-eyebrow-light gv-reveal">Loved By Travellers</span>
+                <h2 class="gv-display gv-reveal gv-reveal-d1 mt-2" style="font-size: clamp(1.8rem, 4vw, 2.6rem); color:#fff;">What our guests say</h2>
+            </div>
+            <div class="row gy-4">
+                <div class="col-12 md:col-4 gv-reveal">
+                    <figure class="gv-quote gv-quote-dark" style="background: rgb(255 255 255 / .06); border-color: rgb(255 255 255 / .14);">
+                        <div class="gv-quote-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <blockquote class="gv-quote-text">"The Manali package was flawlessly organised — great hotel, smooth transfers and the trek guides were brilliant. Already planning our next trip!"</blockquote>
+                        <figcaption class="gv-quote-person">
+                            <span class="gv-avatar">PS</span>
+                            <span><span class="gv-quote-name" style="color:#fff;">Priya Sharma</span><br><span class="gv-quote-role">Manali Adventure · 5.0</span></span>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 md:col-4 gv-reveal gv-reveal-d1">
+                    <figure class="gv-quote gv-quote-dark" style="background: rgb(255 255 255 / .06); border-color: rgb(255 255 255 / .14);">
+                        <div class="gv-quote-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <blockquote class="gv-quote-text">"Our Kerala houseboat cruise was the highlight of our honeymoon. The team arranged everything and support was available anytime we needed."</blockquote>
+                        <figcaption class="gv-quote-person">
+                            <span class="gv-avatar warm">RV</span>
+                            <span><span class="gv-quote-name" style="color:#fff;">Rahul Verma</span><br><span class="gv-quote-role">Kerala Backwaters · 4.9</span></span>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 md:col-4 gv-reveal gv-reveal-d2">
+                    <figure class="gv-quote gv-quote-dark" style="background: rgb(255 255 255 / .06); border-color: rgb(255 255 255 / .14);">
+                        <div class="gv-quote-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+                        <blockquote class="gv-quote-text">"Booked the Goa escape for a quick weekend — great value, fun activities and the beach resort was spotless. Highly recommend GoVibez!"</blockquote>
+                        <figcaption class="gv-quote-person">
+                            <span class="gv-avatar cool">AI</span>
+                            <span><span class="gv-quote-name" style="color:#fff;">Ananya Iyer</span><br><span class="gv-quote-role">Goa Beach Escape · 4.8</span></span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="gv-section">
+        <div class="container">
+            <div class="gv-cta gv-reveal">
+                <span class="gv-eyebrow gv-eyebrow-light" style="justify-content:center;">Limited-Time Deals</span>
+                <h2 class="mt-3">Ready for your next adventure?</h2>
+                <p>Join 25,000+ travellers who booked smarter with GoVibez. Flat 15% off on all packages this season.</p>
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+                    <a href="booking.html" class="gv-btn warm lg">Book Your Trip <i class="bi bi-arrow-right"></i></a>
+                    <a href="packages.html" class="gv-btn ghost lg">Explore Packages</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ Footer ============ -->
+    <footer class="gv-footer">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-12 md:col-4">
+                    <div class="gv-footer-brand">
+                        <span class="gv-brand-icon"><i class="bi bi-airplane-fill"></i></span>
+                        Go<em style="color: var(--gv-teal-400); font-style: normal;">Vibez</em>
+                    </div>
+                    <p>Your trusted travel companion for exploring incredible destinations across India — easy booking, great stays and 24/7 support.</p>
+                    <div class="gv-social">
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 md:col-2">
+                    <h5>Explore</h5>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 md:col-2">
+                    <h5>Support</h5>
+                    <ul>
+                        <li><a href="booking.html">Book a Trip</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html">FAQs</a></li>
+                        <li><a href="contact.html">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 md:col-4">
+                    <h5>Get in Touch</h5>
+                    <ul>
+                        <li><i class="bi bi-geo-alt me-2"></i> 24 Travel Street, Bangalore, India</li>
+                        <li><i class="bi bi-telephone me-2"></i> +91 98765 43210</li>
+                        <li><i class="bi bi-envelope me-2"></i> hello@govibez.travel</li>
+                        <li><i class="bi bi-clock me-2"></i> Mon - Sun · 24/7 Support</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="gv-footer-bottom">
+                <span>&copy; <span data-gv-year>2026</span> GoVibez Travel. All rights reserved.</span>
+                <span>Crafted with care · Bootstrap 6</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ Booking Dialog ============ -->
+    <dialog class="dialog dialog-lg gv-booking" id="bookingDialog" aria-labelledby="bookingDialogLabel">
+        <div class="dialog-header">
+            <h2 class="dialog-title" id="bookingDialogLabel">Book Your Trip</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+        </div>
+        <div class="dialog-body">
+            <div class="gv-booking-summary">
+                <div>
+                    <div class="pkg-name" id="bkPkgName">Selected Package</div>
+                    <div class="pkg-meta" id="bkPkgMeta">Choose a package to begin</div>
+                </div>
+                <div class="pkg-price" id="bkPkgPrice">—</div>
+            </div>
+
+            <form id="bookingForm" novalidate>
+                <div class="form-field">
+                    <label for="bkName" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="bkName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-field">
+                    <label for="bkEmail" class="form-label">Email Address</label>
+                    <input type="email" class="form-control" id="bkEmail" placeholder="name@example.com" required>
+                </div>
+                <div class="row gy-3">
+                    <div class="col-12 md:col-6">
+                        <div class="form-field">
+                            <label for="bkDestination" class="form-label">Destination</label>
+                            <select class="form-control" id="bkDestination" required>
+                                <option value="" selected disabled>Choose destination…</option>
+                                <option value="agra">Agra</option>
+                                <option value="goa">Goa</option>
+                                <option value="jaipur">Jaipur</option>
+                                <option value="manali">Manali</option>
+                                <option value="kerala">Kerala</option>
+                                <option value="kashmir">Kashmir</option>
+                                <option value="ladakh">Ladakh</option>
+                                <option value="andaman">Andaman &amp; Nicobar</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="col-12 md:col-6">
+                        <div class="form-field">
+                            <label for="bkGuests" class="form-label">Travellers</label>
+                            <select class="form-control" id="bkGuests">
+                                <option>1 Adult</option>
+                                <option selected>2 Adults</option>
+                                <option>2 Adults + 1 Child</option>
+                                <option>2 Adults + 2 Children</option>
+                                <option>4+ Adults</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label class="form-label" id="bkDateLabel">Preferred Travel Dates</label>
+                    <button type="button" class="gv-date-btn" id="bkDate"
+                        aria-labelledby="bkDateLabel bkDateValue" data-bs-locale="en-US"
+                        data-bs-date-format='{"month":"2-digit","day":"2-digit","year":"numeric"}'
+                        data-bs-selection-mode="multiple" data-bs-toggle="datepicker">
+                        <i class="bi bi-calendar3"></i>
+                        <span id="bkDateValue" data-bs-datepicker-display>Choose dates</span>
+                    </button>
+                </div>
+                <button type="submit" class="btn-solid theme-primary w-100 mt-2" style="min-height: 3rem; font-weight: 700;">Confirm Booking</button>
+                <p class="form-text text-center mt-2 mb-0">No payment needed now — our team will confirm availability.</p>
+            </form>
+
+            <div id="bookingSuccess" class="d-none text-center py-4">
+                <div class="gv-feature-icon mx-auto mb-3" style="width: 4rem; height: 4rem; font-size: 1.9rem;"><i class="bi bi-check-lg"></i></div>
+                <h3 class="gv-display" style="font-size: 1.5rem;">Booking request received!</h3>
+                <p class="gv-lead mt-2 mb-1">Reference: <strong id="bkRef" class="gv-text-teal"></strong></p>
+                <p class="form-text">Our travel experts will contact you within 24 hours to confirm your trip.</p>
+                <button type="button" class="btn-solid theme-secondary mt-3" data-bs-dismiss="dialog">Done</button>
+            </div>
+        </div>
+    </dialog>
+
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script src="./JS/script.js"></script>
+</body>
+
+</html>
